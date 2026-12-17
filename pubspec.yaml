@@ -1,0 +1,22 @@
+name: orbit_grid
+description: "A collection of star and orbit logic puzzles."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  shared_preferences: ^2.5.6
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/puzzles/puzzles.json
